@@ -306,23 +306,23 @@
         <div class="flex flex-wrap items-center gap-1.5 text-xs font-mono tabular-nums">
           <a href="https://www.tradingview.com/symbols/NSE-NIFTY/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" data-tv-key="NIFTY" aria-label="Open Nifty 50 chart on TradingView" class="ticker-tv px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)]">
             <span class="text-[var(--muted-foreground)]">NIFTY↗</span>
-            <span id="hdr-nifty"><strong class="ml-1 text-[var(--foreground)]">25,526.0</strong> <span class="ml-1 text-[var(--success)]">+0.24%</span></span>
+            <span id="hdr-nifty"><strong class="ml-1 text-[var(--foreground)]">25,390.7</strong> <span class="ml-1 text-[var(--success)]">+0.44%</span></span>
           </a>
           <a href="https://www.tradingview.com/symbols/NSE-BANKNIFTY/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" data-tv-key="BANKNIFTY" aria-label="Open Bank Nifty chart on TradingView" class="ticker-tv px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)]">
             <span class="text-[var(--muted-foreground)]">BN↗</span>
-            <span id="hdr-bn"><strong class="ml-1 text-[var(--foreground)]">62,990.5</strong> <span class="ml-1 text-[var(--success)]">+0.40%</span></span>
+            <span id="hdr-bn"><strong class="ml-1 text-[var(--foreground)]">63,391.8</strong> <span class="ml-1 text-[var(--success)]">+0.66%</span></span>
           </a>
           <a href="https://www.tradingview.com/symbols/BSE-SENSEX/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" data-tv-key="SENSEX" aria-label="Open BSE Sensex chart on TradingView" class="ticker-tv px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)]">
             <span class="text-[var(--muted-foreground)]">SENSEX↗</span>
-            <span id="hdr-sensex"><strong class="ml-1 text-[var(--foreground)]">82,965.3</strong> <span class="ml-1 text-[var(--success)]">+0.16%</span></span>
+            <span id="hdr-sensex"><strong class="ml-1 text-[var(--foreground)]">82,479.2</strong> <span class="ml-1 text-[var(--success)]">+0.37%</span></span>
           </a>
           <a href="https://www.tradingview.com/symbols/NSEIX-NIFTY1!/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" data-tv-key="GIFT" aria-label="Open GIFT Nifty chart on TradingView" class="ticker-tv px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)]">
             <span class="text-[var(--muted-foreground)]">GIFT↗</span>
-            <span id="hdr-gift"><strong class="ml-1 text-[var(--foreground)]">25,510.0</strong> <span class="ml-1 text-[var(--error)]">-0.06%</span></span>
+            <span id="hdr-gift"><strong class="ml-1 text-[var(--foreground)]">25,394.7</strong> <span class="ml-1 text-[var(--success)]">+0.44%</span></span>
           </a>
           <a href="https://www.tradingview.com/symbols/NSE-INDIAVIX/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" data-tv-key="VIX" aria-label="Open India VIX chart on TradingView" class="ticker-tv px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)]">
             <span class="text-[var(--muted-foreground)]">VIX↗</span>
-            <span id="hdr-vix"><strong class="ml-1 text-[var(--foreground)]">13.08</strong> <span class="ml-1 text-[var(--success)]">-2.24%</span></span>
+            <span id="hdr-vix"><strong class="ml-1 text-[var(--foreground)]">12.95</strong> <span class="ml-1 text-[var(--error)]">+2.29%</span></span>
           </a>
         </div>
       </div>
@@ -330,8 +330,8 @@
       <!-- Live Auto-Fetch Status & Force Refresh Controls Bar -->
       <div class="flex flex-wrap items-center justify-between gap-2 py-1.5 border-b border-[var(--card-border)] text-xs">
         <div class="flex flex-wrap items-center gap-2">
-          <span id="feed-status-badge" class="px-2 py-0.5 rounded font-semibold tint-warning">23 DEC · EOD CLOSE</span>
-          <span id="feed-timestamp" class="font-mono text-[var(--muted-foreground)]">23 Dec 2026, 15:30 IST</span>
+          <span id="feed-status-badge" class="px-2 py-0.5 rounded font-semibold tint-warning">SYNCING LIVE…</span>
+          <span id="feed-timestamp" class="font-mono text-[var(--muted-foreground)]">28 Dec 2026, 15:41 IST</span>
           <span id="feed-countdown" class="font-mono px-1.5 py-0.5 rounded bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)]">Next: 60s</span>
         </div>
         <div class="flex flex-wrap items-center gap-1.5">
@@ -342,7 +342,7 @@
             <option value="180">Auto: 3m</option>
             <option value="0">Auto: Off</option>
           </select>
-          <button type="button" id="btn-refresh-live" class="px-3 py-1 rounded font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer shadow-sm" title="Bypass all caches, race all live market feeds in parallel, and force-update all 7 dashboard pages">
+          <button type="button" id="btn-refresh-live" class="px-3 py-1 rounded font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer shadow-sm" title="Bypass all caches, race live GitHub feed & Yahoo quotes in parallel, and force-update all 7 dashboard pages">
             ⚡ Force Refresh
           </button>
           <button type="button" id="btn-quick-sync-toggle" class="px-2.5 py-1 rounded font-medium bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] text-[var(--foreground)] cursor-pointer" title="Enter live spot prices manually if preview sandbox CSP blocks external network calls">
@@ -368,19 +368,19 @@
         <div class="flex flex-wrap items-end gap-2">
           <div class="w-28">
             <label for="qs-nifty" class="block text-[var(--muted-foreground)] mb-0.5">Nifty 50 Spot</label>
-            <input id="qs-nifty" type="number" step="0.5" value="25526.00" class="num-input py-1" />
+            <input id="qs-nifty" type="number" step="0.5" value="25390.65" class="num-input py-1" />
           </div>
           <div class="w-28">
             <label for="qs-bn" class="block text-[var(--muted-foreground)] mb-0.5">Bank Nifty Spot</label>
-            <input id="qs-bn" type="number" step="1" value="62990.50" class="num-input py-1" />
+            <input id="qs-bn" type="number" step="1" value="63391.75" class="num-input py-1" />
           </div>
           <div class="w-28">
             <label for="qs-sensex" class="block text-[var(--muted-foreground)] mb-0.5">BSE Sensex</label>
-            <input id="qs-sensex" type="number" step="1" value="82965.33" class="num-input py-1" />
+            <input id="qs-sensex" type="number" step="1" value="82479.22" class="num-input py-1" />
           </div>
           <div class="w-24">
             <label for="qs-vix" class="block text-[var(--muted-foreground)] mb-0.5">India VIX</label>
-            <input id="qs-vix" type="number" step="0.05" value="13.08" class="num-input py-1" />
+            <input id="qs-vix" type="number" step="0.05" value="12.95" class="num-input py-1" />
           </div>
           <button type="button" id="btn-apply-quick-sync" class="px-3 py-1.5 rounded font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer min-h-[36px]">
             Apply to All 7 Pages
@@ -1886,38 +1886,34 @@
       } catch {}
 
       // =====================================================================
-      // 1. VERIFIED MARKET DATASET (WED 23 DEC 2026 EOD · 29 DEC MONTHLY EXPIRY)
+      // 1. VERIFIED MARKET DATASET (MON 28 DEC 2026 EOD · 29 DEC MONTHLY EXPIRY)
       // =====================================================================
-      let SPOT = 25526.00;
-      let FAIR_PRICE = 25525.70;
-      let ATM_STRIKE = 25550;
-      let LIVE_PCR = 0.84;
-      let LIVE_MAX_PAIN = 25500;
+      let SPOT = 25390.65;
+      let FAIR_PRICE = 25395.00;
+      let ATM_STRIKE = 25400;
+      let LIVE_PCR = 0.94;
+      let LIVE_MAX_PAIN = 25350;
       let LIVE_EXPIRY_LABEL = '29 Dec 2026';
-      let LIVE_DTE = 5;
+      let LIVE_DTE = 1;
       const LOT_SIZE = 65;
 
-      // Verified 23 Dec 2026 EOD Nifty 29 Dec Monthly Expiry Option Chain (Anand Rathi / Quantsapp / StockMojo, OI in Lakhs)
+      // Baseline Nifty 29 Dec Monthly Expiry Option Chain (Auto-replaced immediately by live market_data.json)
       const OPTION_CHAIN = [
-        { strike: 25000, cOI: 12.4,  cChg: -8.2,   cLtp: 565.20, cDay: +38.40, cIv: 13.4, cD: 0.92, cG: 0.0004, cT: -5.80,  cV: 4.55,  cB: 'SC', pLtp: 18.40,  pDay: -9.80,  pChg: +18.2, pOI: 81.1,  pIv: 13.6, pD: -0.08, pG: 0.0004, pT: -5.40,  pV: 4.50,  pB: 'SB' },
-        { strike: 25200, cOI: 14.8,  cChg: -5.4,   cLtp: 378.60, cDay: +34.20, cIv: 13.0, cD: 0.83, cG: 0.0007, cT: -8.90,  cV: 7.40,  cB: 'SC', pLtp: 33.80,  pDay: -14.20, pChg: +21.4, pOI: 46.5,  pIv: 13.2, pD: -0.17, pG: 0.0007, pT: -8.50,  pV: 7.35,  pB: 'SB' },
-        { strike: 25300, cOI: 25.4,  cChg: -2.4,   cLtp: 291.40, cDay: +29.50, cIv: 12.7, cD: 0.75, cG: 0.0009, cT: -10.80, cV: 9.25,  cB: 'SC', pLtp: 49.20,  pDay: -17.60, pChg: +28.4, pOI: 58.2,  pIv: 12.9, pD: -0.25, pG: 0.0009, pT: -10.40, pV: 9.20,  pB: 'SB' },
-        { strike: 25350, cOI: 10.1,  cChg: +71.3,  cLtp: 249.80, cDay: +26.10, cIv: 12.5, cD: 0.70, cG: 0.0010, cT: -11.80, cV: 10.10, cB: 'LB', pLtp: 61.10,  pDay: -19.80, pChg: +34.2, pOI: 31.4,  pIv: 12.7, pD: -0.30, pG: 0.0010, pT: -11.40, pV: 10.05, pB: 'SB' },
-        { strike: 25400, cOI: 67.4,  cChg: +36.5,  cLtp: 210.40, cDay: +22.40, cIv: 12.4, cD: 0.65, cG: 0.0011, cT: -12.60, cV: 10.80, cB: 'LB', pLtp: 75.60,  pDay: -22.10, pChg: +44.1, pOI: 78.4,  pIv: 12.6, pD: -0.35, pG: 0.0011, pT: -12.20, pV: 10.75, pB: 'SB' },
-        { strike: 25450, cOI: 26.3,  cChg: +111.0, cLtp: 172.80, cDay: +18.70, cIv: 12.2, cD: 0.59, cG: 0.0011, cT: -13.20, cV: 11.35, cB: 'LB', pLtp: 94.20,  pDay: -24.40, pChg: +48.5, pOI: 42.8,  pIv: 12.4, pD: -0.41, pG: 0.0011, pT: -12.80, pV: 11.30, pB: 'SB' },
-        { strike: 25500, cOI: 125.8, cChg: +46.6,  cLtp: 137.30, cDay: +14.90, cIv: 12.1, cD: 0.54, cG: 0.0012, cT: -13.65, cV: 11.68, cB: 'SB', pLtp: 118.40, pDay: -26.80, pChg: +57.0, pOI: 119.0, pIv: 12.3, pD: -0.46, pG: 0.0012, pT: -13.25, pV: 11.65, pB: 'SB' },
-        { strike: 25550, cOI: 35.9,  cChg: +45.6,  cLtp: 113.40, cDay: +11.60, cIv: 12.1, cD: 0.48, cG: 0.0012, cT: -13.80, cV: 11.75, cB: 'SB', pLtp: 151.10, pDay: -29.20, pChg: +39.2, pOI: 24.6,  pIv: 12.3, pD: -0.52, pG: 0.0012, pT: -13.40, pV: 11.72, pB: 'SB' },
-        { strike: 25600, cOI: 71.2,  cChg: +21.8,  cLtp: 90.15,  cDay: +8.40,  cIv: 12.0, cD: 0.42, cG: 0.0011, cT: -13.40, cV: 11.45, cB: 'SB', pLtp: 186.50, pDay: -31.80, pChg: +12.5, pOI: 38.2,  pIv: 12.2, pD: -0.58, pG: 0.0011, pT: -13.00, pV: 11.40, pB: 'LU' },
-        { strike: 25650, cOI: 23.2,  cChg: -1.0,   cLtp: 69.80,  cDay: +5.90,  cIv: 12.1, cD: 0.36, cG: 0.0011, cT: -12.60, cV: 10.90, cB: 'SC', pLtp: 224.20, pDay: -34.10, pChg: -4.2,  pOI: 14.5,  pIv: 12.3, pD: -0.64, pG: 0.0011, pT: -12.20, pV: 10.85, pB: 'LU' },
-        { strike: 25700, cOI: 93.6,  cChg: +10.1,  cLtp: 52.40,  cDay: +3.60,  cIv: 12.2, cD: 0.30, cG: 0.0010, cT: -11.60, cV: 10.10, cB: 'SB', pLtp: 265.10, pDay: -36.50, pChg: -11.8, pOI: 28.4,  pIv: 12.4, pD: -0.70, pG: 0.0010, pT: -11.20, pV: 10.05, pB: 'LU' },
-        { strike: 25800, cOI: 86.4,  cChg: +8.4,   cLtp: 27.60,  cDay: +1.10,  cIv: 12.5, cD: 0.20, cG: 0.0008, cT: -9.10,  cV: 8.15,  cB: 'SB', pLtp: 348.80, pDay: -41.20, pChg: -14.5, pOI: 19.2,  pIv: 12.7, pD: -0.80, pG: 0.0008, pT: -8.70,  pV: 8.10,  pB: 'LU' },
-        { strike: 26000, cOI: 172.0, cChg: +14.5,  cLtp: 8.20,   cDay: -0.60,  cIv: 13.1, cD: 0.07, cG: 0.0003, cT: -4.40,  cV: 4.10,  cB: 'SB', pLtp: 528.40, pDay: -49.50, pChg: -18.0, pOI: 14.8,  pIv: 13.3, pD: -0.93, pG: 0.0003, pT: -4.10,  pV: 4.05,  pB: 'LU' }
+        { strike: 25000, cOI: 12.4,  cChg: -8.2,   cLtp: 405.20, cDay: +62.40, cIv: 13.4, cD: 0.94, cG: 0.0005, cT: -10.80, cV: 1.95,  cB: 'SC', pLtp: 9.80,   pDay: -14.80, pChg: +18.2, pOI: 81.1,  pIv: 13.6, pD: -0.06, pG: 0.0005, pT: -9.40,  pV: 1.90,  pB: 'SB' },
+        { strike: 25200, cOI: 18.8,  cChg: -6.4,   cLtp: 218.60, cDay: +58.20, cIv: 13.0, cD: 0.81, cG: 0.0014, cT: -24.90, cV: 3.70,  cB: 'SC', pLtp: 22.80,  pDay: -26.20, pChg: +26.4, pOI: 62.5,  pIv: 13.2, pD: -0.19, pG: 0.0014, pT: -22.50, pV: 3.65,  pB: 'SB' },
+        { strike: 25250, cOI: 22.4,  cChg: -4.2,   cLtp: 175.40, cDay: +56.50, cIv: 12.9, cD: 0.74, cG: 0.0017, cT: -29.80, cV: 4.35,  cB: 'SC', pLtp: 29.90,  pDay: -32.60, pChg: +31.4, pOI: 54.2,  pIv: 13.1, pD: -0.26, pG: 0.0017, pT: -27.40, pV: 4.30,  pB: 'SB' },
+        { strike: 25300, cOI: 34.4,  cChg: -5.4,   cLtp: 134.80, cDay: +55.10, cIv: 12.9, cD: 0.67, cG: 0.0020, cT: -33.80, cV: 4.85,  cB: 'SC', pLtp: 39.60,  pDay: -39.80, pChg: +38.2, pOI: 98.2,  pIv: 13.1, pD: -0.33, pG: 0.0020, pT: -30.90, pV: 4.80,  pB: 'SB' },
+        { strike: 25350, cOI: 42.1,  cChg: -8.5,   cLtp: 97.60,  cDay: +54.90, cIv: 12.9, cD: 0.58, cG: 0.0022, cT: -35.90, cV: 5.18,  cB: 'SC', pLtp: 53.10,  pDay: -47.10, pChg: +44.1, pOI: 86.4,  pIv: 13.1, pD: -0.42, pG: 0.0022, pT: -32.20, pV: 5.15,  pB: 'SB' },
+        { strike: 25400, cOI: 143.7, cChg: -10.2,  cLtp: 66.02,  cDay: +54.74, cIv: 12.9, cD: 0.49, cG: 0.0023, cT: -36.39, cV: 5.30,  cB: 'SC', pLtp: 71.90,  pDay: -56.98, pChg: +41.0, pOI: 139.0, pIv: 13.1, pD: -0.51, pG: 0.0023, pT: -32.40, pV: 5.30,  pB: 'SB' },
+        { strike: 25450, cOI: 68.4,  cChg: +14.6,  cLtp: 41.80,  cDay: +32.90, cIv: 13.0, cD: 0.40, cG: 0.0022, cT: -34.65, cV: 5.14,  cB: 'SB', pLtp: 97.40,  pDay: -62.80, pChg: +22.0, pOI: 49.0,  pIv: 13.2, pD: -0.60, pG: 0.0022, pT: -30.25, pV: 5.10,  pB: 'SB' },
+        { strike: 25500, cOI: 158.9, cChg: +24.6,  cLtp: 24.40,  cDay: +18.60, cIv: 13.1, cD: 0.31, cG: 0.0020, cT: -30.80, cV: 4.72,  cB: 'SB', pLtp: 131.10, pDay: -69.20, pChg: +8.2,  pOI: 52.6,  pIv: 13.3, pD: -0.69, pG: 0.0020, pT: -26.40, pV: 4.68,  pB: 'SB' },
+        { strike: 25550, cOI: 54.2,  cChg: +18.8,  cLtp: 13.20,  cDay: +9.40,  cIv: 13.2, cD: 0.22, cG: 0.0017, cT: -24.40, cV: 4.05,  cB: 'SB', pLtp: 171.50, pDay: -74.80, pChg: -4.5,  pOI: 28.2,  pIv: 13.4, pD: -0.78, pG: 0.0017, pT: -21.00, pV: 4.00,  pB: 'LU' },
+        { strike: 25600, cOI: 112.6, cChg: +16.0,  cLtp: 6.80,   cDay: +4.90,  cIv: 13.4, cD: 0.14, cG: 0.0013, cT: -17.60, cV: 3.10,  cB: 'SB', pLtp: 216.20, pDay: -79.10, pChg: -9.2,  pOI: 21.5,  pIv: 13.6, pD: -0.86, pG: 0.0013, pT: -15.20, pV: 3.05,  pB: 'LU' },
+        { strike: 25700, cOI: 96.4,  cChg: +10.1,  cLtp: 2.10,   cDay: +1.10,  cIv: 13.7, cD: 0.05, cG: 0.0006, cT: -7.60,  cV: 1.50,  cB: 'SB', pLtp: 312.10, pDay: -86.50, pChg: -13.8, pOI: 16.4,  pIv: 13.9, pD: -0.95, pG: 0.0006, pT: -6.20,  pV: 1.45,  pB: 'LU' }
       ];
 
-      // Recent Daily OHLC Candles (Verified Dec 10 - Wed Dec 23 2026 EOD)
+      // Recent Daily OHLC Candles (Auto-synced from Yahoo 1d bars on load; baseline through Mon 28 Dec 2026 EOD)
       const DAILY_CANDLES = [
-        { date: '10 Dec', o: 25891.15, h: 26008.25, l: 25704.40, c: 25719.45 },
-        { date: '11 Dec', o: 25590.35, h: 25953.90, l: 25549.90, c: 25921.80 },
         { date: '14 Dec', o: 25989.15, h: 26046.40, l: 25798.10, c: 25885.85 },
         { date: '15 Dec', o: 26017.20, h: 26050.20, l: 25815.25, c: 25900.60 },
         { date: '16 Dec', o: 25865.00, h: 25890.00, l: 25637.00, c: 25666.70 },
@@ -1925,7 +1921,9 @@
         { date: '18 Dec', o: 25645.00, h: 25819.60, l: 25543.30, c: 25728.55 },
         { date: '21 Dec', o: 25630.00, h: 25665.00, l: 25515.00, c: 25546.30 },
         { date: '22 Dec', o: 25555.00, h: 25582.00, l: 25420.50, c: 25465.20 },
-        { date: '23 Dec', o: 25475.00, h: 25562.40, l: 25404.80, c: 25526.00 }
+        { date: '23 Dec', o: 25475.00, h: 25562.40, l: 25404.80, c: 25526.00 },
+        { date: '24 Dec', o: 25490.45, h: 25496.25, l: 25253.00, c: 25280.40 },
+        { date: '28 Dec', o: 25280.80, h: 25390.65, l: 25163.55, c: 25390.65 }
       ];
 
       // =====================================================================
@@ -2432,9 +2430,10 @@
       // =====================================================================
       // 9. BANK NIFTY CORRELATION & OPTION CHAIN (29 DEC 2026 · LOT 30)
       // =====================================================================
-      let BN_FUT = 63140;
-      let BN_ATM = 63000;
-      let BN_PCR = 0.84;
+      let BN_FUT = 63430;
+      let BN_ATM = 63400;
+      let BN_PCR = 0.98;
+      let BN_MAX_PAIN = 63400;
       const BN_CHAIN = [
         { strike: 62000, cOI: 4.2,  cChg: -6.4,  cLtp: 1185.40, cDay: +162.10, cIv: 15.1, cD: 0.78, cG: 0.0002, cT: -24.10, cV: 35.10, pLtp: 176.20,  pDay: -68.40,  pChg: +16.4, pOI: 11.4, pIv: 15.3, pD: -0.22, pG: 0.0002, pT: -23.50, pV: 35.00 },
         { strike: 62500, cOI: 6.8,  cChg: -4.2,  cLtp: 812.60,  cDay: +138.40, cIv: 14.8, cD: 0.66, cG: 0.0003, cT: -31.80, cV: 42.50, pLtp: 304.80,  pDay: -94.60,  pChg: +28.2, pOI: 14.2, pIv: 15.0, pD: -0.34, pG: 0.0003, pT: -31.10, pV: 42.40 },
@@ -2589,10 +2588,10 @@
       });
 
       // =====================================================================
-      // 10. BSE SENSEX OPTION BUY / SELL DESK (24 DEC 2026 · LOT 20)
+      // 10. BSE SENSEX OPTION BUY / SELL DESK (LOT 20 · AUTO-SYNCED)
       // =====================================================================
-      let SX_FAIR = 82965.33;
-      let SX_ATM = 83000;
+      let SX_FAIR = 82479.22;
+      let SX_ATM = 82500;
       const SX_LOT = 20;
 
       // Sensex 24 Dec 2026 Weekly Expiry Option Chain (23 Dec EOD, OI in Lakhs)
@@ -2975,19 +2974,20 @@
 
       const LIVE_STATE = {
         mode: 'snapshot',
-        fetchedAt: '23 Dec 2026, 15:30 IST (Verified EOD)',
-        sourceLabel: '23 Dec 2026 EOD Verified Snapshot',
+        fetchedAt: '28 Dec 2026, 15:41 IST (Verified EOD)',
+        sourceLabel: '28 Dec 2026 EOD Verified Snapshot',
+        marketTimeEpoch: 1798452663,
         indices: {
-          NIFTY:     { price: 25526.00, prevClose: 25465.20, change: +60.80,  changePct: +0.24, open: 25475.00, high: 25562.40, low: 25404.80, volume: 246800000 },
-          BANKNIFTY: { price: 62990.50, prevClose: 62739.00, change: +251.50, changePct: +0.40, open: 62790.00, high: 63120.00, low: 62640.00, volume: 108500000 },
-          SENSEX:    { price: 82965.33, prevClose: 82831.56, change: +133.77, changePct: +0.16, open: 82850.00, high: 83125.00, low: 82645.00, volume: 84200000 },
-          GIFT:      { price: 25510.00, prevClose: 25526.00, change: -16.00,  changePct: -0.06 },
-          VIX:       { price: 13.08,    prevClose: 13.38,    change: -0.30,   changePct: -2.24 }
+          NIFTY:     { price: 25390.65, prevClose: 25280.40, change: +110.25, changePct: +0.44, open: 25280.80, high: 25390.65, low: 25163.55, volume: 339729357 },
+          BANKNIFTY: { price: 63391.75, prevClose: 62977.10, change: +414.65, changePct: +0.66, open: 62871.75, high: 63404.55, low: 62438.30, volume: 201537165 },
+          SENSEX:    { price: 82479.22, prevClose: 82179.20, change: +300.02, changePct: +0.37, open: 82198.13, high: 82570.64, low: 81864.40, volume: 113570928 },
+          GIFT:      { price: 25394.65, prevClose: 25280.40, change: +114.25, changePct: +0.44 },
+          VIX:       { price: 12.95,    prevClose: 12.66,    change: +0.29,   changePct: +2.29 }
         },
         bars1m: {
-          NIFTY:     buildSession1mBars({ open: 25475.00, high: 25562.40, low: 25404.80, close: 25526.00, totalVol: 246800000, seed: 2312 }),
-          BANKNIFTY: buildSession1mBars({ open: 62790.00, high: 63120.00, low: 62640.00, close: 62990.50, totalVol: 108500000, seed: 4624 }),
-          SENSEX:    buildSession1mBars({ open: 82850.00, high: 83125.00, low: 82645.00, close: 82965.33, totalVol: 84200000,  seed: 6936 })
+          NIFTY:     buildSession1mBars({ open: 25280.80, high: 25390.65, low: 25163.55, close: 25390.65, totalVol: 339729357, seed: 2812 }),
+          BANKNIFTY: buildSession1mBars({ open: 62871.75, high: 63404.55, low: 62438.30, close: 63391.75, totalVol: 201537165, seed: 5624 }),
+          SENSEX:    buildSession1mBars({ open: 82198.13, high: 82570.64, low: 81864.40, close: 82479.22, totalVol: 113570928, seed: 8436 })
         },
         bars1h: {
           NIFTY:     buildHistorical1hBars(NIFTY_DAILY_HIST, 8111),
@@ -3324,11 +3324,13 @@
         const spot = idx.price;
         const step = isBN || isSX ? 100 : 50;
         const lotSize = isBN ? 30 : (isSX ? 20 : LOT_SIZE);
-        const dte = isSX ? 1 : (isBN ? 5 : LIVE_DTE);
-        const expiryLbl = isSX ? '24 Dec Weekly (1 DTE)' : (isBN ? '29 Dec Monthly (5 DTE)' : `${LIVE_EXPIRY_LABEL} (${LIVE_DTE} DTE)`);
+        const dte = isSX ? Math.max(1, LIVE_DTE) : (isBN ? Math.max(1, LIVE_DTE) : Math.max(1, LIVE_DTE));
+        const expiryLbl = isSX ? `Weekly (${dte} DTE)` : `${LIVE_EXPIRY_LABEL} (${dte} DTE)`;
         const pcr = isBN ? BN_PCR : (isSX ? 1.05 : LIVE_PCR);
-        const maxPain = isBN ? 63000 : (isSX ? 83000 : LIVE_MAX_PAIN);
-        const gammaFlip = isBN ? Math.round((spot - 140) / 10) * 10 : (isSX ? Math.round((spot - 120) / 10) * 10 : 25448);
+        const maxPain = isBN ? (BN_MAX_PAIN || Math.round(spot / 100) * 100) : (isSX ? Math.round(spot / 100) * 100 : LIVE_MAX_PAIN);
+        const gammaFlip = isBN
+          ? Math.round((spot - 140) / 10) * 10
+          : (isSX ? Math.round((spot - 120) / 10) * 10 : Math.round((LIVE_MAX_PAIN - 40) / 5) * 5);
 
         // Compute Call & Put totals and OI-Change weighted buildup
         let totCOI = 0, totPOI = 0, netCAdd = 0, netPAdd = 0;
@@ -4937,27 +4939,27 @@
         const nSpot = LIVE_STATE.indices.NIFTY.price || SPOT;
         const bnSpot = LIVE_STATE.indices.BANKNIFTY.price || 63909.60;
         const sxSpot = LIVE_STATE.indices.SENSEX.price || 83654.40;
-        const vix = LIVE_STATE.indices.VIX.price || 13.39;
+        const vix = LIVE_STATE.indices.VIX.price || 12.95;
 
         SPOT = nSpot;
-        FAIR_PRICE = LIVE_STATE.mode === 'live' ? +(nSpot + 18).toFixed(2) : 25525.70;
+        FAIR_PRICE = +(nSpot + (LIVE_DTE <= 1 ? 4.35 : 18)).toFixed(2);
         ATM_STRIKE = Math.round(nSpot / 50) * 50;
-        BN_FUT = LIVE_STATE.mode === 'live' ? +(bnSpot + 140).toFixed(2) : 63140.00;
+        BN_FUT = +(bnSpot + (LIVE_DTE <= 1 ? 38 : 140)).toFixed(2);
         BN_ATM = Math.round(bnSpot / 100) * 100;
         SX_FAIR = sxSpot;
         SX_ATM = Math.round(sxSpot / 100) * 100;
 
         // If Spot shifted >200 pts outside our static Nifty strikes, recenter chain dynamically
-        const minK = OPTION_CHAIN[0]?.strike || 25400;
-        const maxK = OPTION_CHAIN[OPTION_CHAIN.length - 1]?.strike || 26200;
+        const minK = OPTION_CHAIN[0]?.strike || 25000;
+        const maxK = OPTION_CHAIN[OPTION_CHAIN.length - 1]?.strike || 25700;
         if (nSpot < minK + 100 || nSpot > maxK - 100) {
           const baseATM = ATM_STRIKE;
           OPTION_CHAIN.length = 0;
           for (let off = -350; off <= 450; off += 50) {
             const K = baseATM + off;
             const iv = Math.max(10.5, vix + 0.4 + Math.abs(off) * 0.002);
-            const ce = calcBS(nSpot, K, LIVE_DTE, iv, 'CE');
-            const pe = calcBS(nSpot, K, LIVE_DTE, iv + 0.2, 'PE');
+            const ce = calcBS(nSpot, K, Math.max(1, LIVE_DTE), iv, 'CE');
+            const pe = calcBS(nSpot, K, Math.max(1, LIVE_DTE), iv + 0.2, 'PE');
             const dist = Math.abs(off);
             const cOI = +(Math.max(8, (off >= 0 ? 95 : 22) * Math.exp(-dist / 350))).toFixed(1);
             const pOI = +(Math.max(8, (off <= 0 ? 92 : 18) * Math.exp(-dist / 350))).toFixed(1);
@@ -4972,8 +4974,8 @@
           // Keep verified OI walls, re-price LTP & Greeks live to current Spot & VIX
           OPTION_CHAIN.forEach(r => {
             const iv = Math.max(10.5, vix + 0.4 + Math.abs(r.strike - nSpot) * 0.002);
-            const ce = calcBS(nSpot, r.strike, LIVE_DTE, iv, 'CE');
-            const pe = calcBS(nSpot, r.strike, LIVE_DTE, iv + 0.2, 'PE');
+            const ce = calcBS(nSpot, r.strike, Math.max(1, LIVE_DTE), iv, 'CE');
+            const pe = calcBS(nSpot, r.strike, Math.max(1, LIVE_DTE), iv + 0.2, 'PE');
             r.cDay = +(ce.price - r.cLtp).toFixed(2);
             r.pDay = +(pe.price - r.pLtp).toFixed(2);
             r.cLtp = +ce.price.toFixed(2);
@@ -4984,22 +4986,54 @@
           });
         }
 
-        // Re-price Bank Nifty & Sensex chains live when spot moves
+        // Re-price or recenter Bank Nifty chain live when spot moves
         if (LIVE_STATE.mode === 'live' && !LIVE_STATE.hasLiveBNChain) {
           const bnIv = Math.max(12, vix + 1.8);
+          const bnDte = Math.max(1, LIVE_DTE);
           BN_CHAIN.forEach(r => {
-            const ce = calcBS(bnSpot, r.strike, 8, bnIv, 'CE');
-            const pe = calcBS(bnSpot, r.strike, 8, bnIv + 0.2, 'PE');
+            const ce = calcBS(bnSpot, r.strike, bnDte, bnIv, 'CE');
+            const pe = calcBS(bnSpot, r.strike, bnDte, bnIv + 0.2, 'PE');
             r.cLtp = +ce.price.toFixed(2); r.pLtp = +pe.price.toFixed(2);
             r.cD = +ce.delta.toFixed(2); r.pD = +pe.delta.toFixed(2);
             r.cT = +ce.theta.toFixed(2); r.pT = +pe.theta.toFixed(2);
           });
         }
-        if (LIVE_STATE.mode === 'live') {
-          const sxIv = Math.max(11.5, vix + 1.0);
+
+        // Dynamically recenter Sensex chain if spot drifted >300 pts from midpoint, and re-price Greeks
+        const minSxK = SENSEX_CHAIN[0]?.strike || 82000;
+        const maxSxK = SENSEX_CHAIN[SENSEX_CHAIN.length - 1]?.strike || 84000;
+        const midSxK = (minSxK + maxSxK) / 2;
+        const sxIv = Math.max(11.5, vix + 1.0);
+        const sxDte = Math.max(1, LIVE_DTE <= 2 ? LIVE_DTE : 3);
+        if (Math.abs(sxSpot - midSxK) > 300 || sxSpot < minSxK + 400 || sxSpot > maxSxK - 400) {
+          const baseSxATM = SX_ATM;
+          const sxOffsets = [-1000, -600, -400, -200, -100, 0, 100, 200, 400, 500, 800, 1000];
+          const sxChgPct = LIVE_STATE.indices.SENSEX?.changePct || 0;
+          SENSEX_CHAIN.length = 0;
+          sxOffsets.forEach(off => {
+            const K = baseSxATM + off;
+            const ivC = +(sxIv + Math.abs(off) * 0.0008).toFixed(1);
+            const ivP = +(ivC + 0.15).toFixed(1);
+            const ce = calcBS(sxSpot, K, sxDte, ivC, 'CE');
+            const pe = calcBS(sxSpot, K, sxDte, ivP, 'PE');
+            const dist = Math.abs(off);
+            const isRound = K % 500 === 0;
+            const boost = isRound ? 1.55 : 1.0;
+            const cOI = +(Math.max(0.5, (off >= 0 ? 5.6 : 1.5) * boost * Math.exp(-dist / 650))).toFixed(2);
+            const pOI = +(Math.max(0.45, (off <= 0 ? 6.1 : 1.3) * boost * Math.exp(-dist / 650))).toFixed(2);
+            const cChg = +(off >= 0 ? (sxChgPct > 0.2 ? -6.5 + off / 60 : 28.0) : -12.4).toFixed(1);
+            const pChg = +(off <= 0 ? (sxChgPct > 0 ? 48.0 - dist / 25 : -8.0) : -14.2).toFixed(1);
+            SENSEX_CHAIN.push({
+              strike: K, cOI, cChg, cLtp: +ce.price.toFixed(2), cDay: +(ce.delta * (LIVE_STATE.indices.SENSEX?.change || 0)).toFixed(2),
+              cIv: ivC, cD: +ce.delta.toFixed(2), cG: +ce.gamma.toFixed(4), cT: +ce.theta.toFixed(2), cV: +ce.vega.toFixed(2),
+              pLtp: +pe.price.toFixed(2), pDay: +(pe.delta * (LIVE_STATE.indices.SENSEX?.change || 0)).toFixed(2),
+              pChg, pOI, pIv: ivP, pD: +pe.delta.toFixed(2), pG: +pe.gamma.toFixed(4), pT: +pe.theta.toFixed(2), pV: +pe.vega.toFixed(2)
+            });
+          });
+        } else if (LIVE_STATE.mode === 'live') {
           SENSEX_CHAIN.forEach(r => {
-            const ce = calcBS(sxSpot, r.strike, 3, sxIv, 'CE');
-            const pe = calcBS(sxSpot, r.strike, 3, sxIv + 0.2, 'PE');
+            const ce = calcBS(sxSpot, r.strike, sxDte, sxIv, 'CE');
+            const pe = calcBS(sxSpot, r.strike, sxDte, sxIv + 0.2, 'PE');
             r.cLtp = +ce.price.toFixed(2); r.pLtp = +pe.price.toFixed(2);
             r.cD = +ce.delta.toFixed(2); r.pD = +pe.delta.toFixed(2);
             r.cT = +ce.theta.toFixed(2); r.pT = +pe.theta.toFixed(2);
@@ -5026,7 +5060,7 @@
         if (badge) {
           badge.textContent = LIVE_STATE.mode === 'live'
             ? `LIVE · ${LIVE_STATE.sourceLabel.toUpperCase()}`
-            : '23 DEC EOD SNAPSHOT';
+            : '28 DEC EOD SNAPSHOT';
           badge.className = 'px-2 py-0.5 rounded font-semibold ' + (LIVE_STATE.mode === 'live' ? 'tint-success' : 'tint-warning');
         }
         if (tsEl) tsEl.textContent = LIVE_STATE.fetchedAt;
@@ -5053,13 +5087,13 @@
         const gf = LIVE_STATE.indices.GIFT;
         const vx = LIVE_STATE.indices.VIX;
         const atmRow = OPTION_CHAIN.find(r => r.strike === ATM_STRIKE) || OPTION_CHAIN[Math.floor(OPTION_CHAIN.length / 2)];
-        const straddle = atmRow ? (atmRow.cLtp + atmRow.pLtp) : 264.5;
+        const straddle = atmRow ? (atmRow.cLtp + atmRow.pLtp) : 137.9;
 
         // ---- PAGE 1: Nifty Chain & Multi-Instrument Trend Sync ----
         const setHTML = (id, html) => { const e = document.getElementById(id); if (e) e.innerHTML = html; };
         const setTxt  = (id, txt)  => { const e = document.getElementById(id); if (e) e.textContent = txt; };
 
-        setTxt('p1-subtitle', `${LIVE_STATE.mode === 'live' ? 'LIVE AUTO-SYNCED (' + LIVE_STATE.fetchedAt + ')' : 'Verified Wed 23 Dec 2026 EOD'} · Nifty ${LIVE_EXPIRY_LABEL} Expiry · Spot, Futures & GIFT alignment.`);
+        setTxt('p1-subtitle', `${LIVE_STATE.mode === 'live' ? 'LIVE AUTO-SYNCED (' + LIVE_STATE.fetchedAt + ')' : 'Verified Mon 28 Dec 2026 EOD'} · Nifty ${LIVE_EXPIRY_LABEL} Expiry (${LIVE_DTE} DTE) · Spot, Futures & GIFT alignment.`);
         setTxt('p1-pcr-badge', `PCR (OI): ${LIVE_PCR.toFixed(2)}`);
         const p1Bias = document.getElementById('p1-bias-badge');
         if (p1Bias) {
@@ -5110,12 +5144,12 @@
         if (p4Strip) {
           const dTop = (26142 - n.price).toFixed(0);
           const d26k = (26000 - n.price).toFixed(0);
-          const dBot = (n.price - 25500).toFixed(0);
+          const dBot = (n.price - 25200).toFixed(0);
           p4Strip.innerHTML = `
             <span>Live Nifty: <strong class="text-[var(--foreground)]">${n.price.toLocaleString('en-IN', { minimumFractionDigits: 2 })}</strong></span>
             <span>To 26,000 Wall: <strong class="text-[var(--warning)]">${d26k > 0 ? '+' + d26k : d26k} pts</strong></span>
             <span>To 26,142 Breakout: <strong class="text-[var(--primary)]">${dTop > 0 ? '+' + dTop : dTop} pts</strong></span>
-            <span>Above 25,500 Floor: <strong class="text-[var(--success)]">+${dBot} pts</strong></span>
+            <span>Above 25,200 Floor: <strong class="text-[var(--success)]">${dBot >= 0 ? '+' + dBot : dBot} pts</strong></span>
             <span>India VIX: <strong>${vx.price.toFixed(2)}</strong></span>
           `;
         }
@@ -5141,9 +5175,9 @@
             <div style="width: ${bearP}%; background-color: var(--error); color: var(--background);" class="flex items-center justify-center px-1 truncate">Breakdown ${bearP}%</div>
           `;
         }
-        setTxt('p5-bull-title', `${bullP}% — Sustained Upside Breakout (>25,850–26,000)`);
+        setTxt('p5-bull-title', `${bullP}% — Sustained Upside Breakout (>${(ATM_STRIKE + 100).toLocaleString('en-IN')}–${(ATM_STRIKE + 200).toLocaleString('en-IN')})`);
         setTxt('p5-chop-title', `${chopP}% — Fakeout / Max Pain Chop (${(LIVE_MAX_PAIN - 100).toLocaleString('en-IN')}–${(LIVE_MAX_PAIN + 150).toLocaleString('en-IN')})`);
-        setTxt('p5-bear-title', `${bearP}% — Downside Breakdown (<25,650 / 25,550)`);
+        setTxt('p5-bear-title', `${bearP}% — Downside Breakdown (<${(ATM_STRIKE - 100).toLocaleString('en-IN')} / ${(ATM_STRIKE - 200).toLocaleString('en-IN')})`);
         const p5Row = document.getElementById('p5-live-spot-row');
         if (p5Row) {
           p5Row.innerHTML = `<td class="font-semibold">Live Spot / Max Pain</td><td class="text-right font-mono font-bold">${Math.round(n.price).toLocaleString('en-IN')} / ${LIVE_MAX_PAIN.toLocaleString('en-IN')}</td><td>Spot ${n.price.toFixed(1)} (${fmtSign(n.changePct, 2)}%) · Fut ${FAIR_PRICE.toFixed(0)} · GIFT ${gf.price.toFixed(0)}</td>`;
@@ -5158,10 +5192,10 @@
         setHTML('p6-spot-val', `${bn.price.toLocaleString('en-IN', { minimumFractionDigits: 2 })} <span class="text-xs ${bn.changePct >= 0 ? 'text-[var(--success)]' : 'text-[var(--error)]'}">${fmtSign(bn.changePct, 2)}%</span>`);
         setTxt('p6-spot-ohlc', `L: ${(bn.low || bn.price).toLocaleString('en-IN')} · H: ${(bn.high || bn.price).toLocaleString('en-IN')} · Prev: ${(bn.prevClose || bn.price).toLocaleString('en-IN')}`);
         setHTML('p6-fut-val', `${BN_FUT.toLocaleString('en-IN', { minimumFractionDigits: 2 })} <span class="text-xs text-[var(--success)]">+${(BN_FUT - bn.price).toFixed(1)} Prem</span>`);
-        setHTML('p6-fut-meta', `ATM Strike: <strong>${BN_ATM.toLocaleString('en-IN')}</strong> · 50-DMA: 59,824 · 200-DMA: 57,059`);
+        setHTML('p6-fut-meta', `ATM Strike: <strong>${BN_ATM.toLocaleString('en-IN')}</strong> · Max Pain: <strong>${(BN_MAX_PAIN || BN_ATM).toLocaleString('en-IN')}</strong> · ${LIVE_EXPIRY_LABEL}`);
         setHTML('p6-ratio-val', `Ratio ${bnRatio.toFixed(4)} <span class="text-xs text-[var(--muted-foreground)]">BN/Nifty</span>`);
-        setTxt('sync-nifty-lbl', `Live Nifty 50 Spot (Prev Close: ${(n.prevClose || 25660.25).toLocaleString('en-IN')})`);
-        setTxt('sync-bn-lbl', `Live Bank Nifty Spot (Prev Close: ${(bn.prevClose || 63579.75).toLocaleString('en-IN')})`);
+        setTxt('sync-nifty-lbl', `Live Nifty 50 Spot (Prev Close: ${(n.prevClose || 25280.40).toLocaleString('en-IN')})`);
+        setTxt('sync-bn-lbl', `Live Bank Nifty Spot (Prev Close: ${(bn.prevClose || 62977.10).toLocaleString('en-IN')})`);
         if (!bnSyncManuallyEdited) {
           const sn = document.getElementById('sync-nifty');
           const sb = document.getElementById('sync-bn');
@@ -5174,8 +5208,9 @@
 
         // ---- PAGE 7: BSE Sensex Option Buy / Sell Desk ----
         const sxIv = Math.max(11.5, vx.price + 1.0);
-        const sxAtmCe = calcBS(sx.price, SX_ATM, 3, sxIv, 'CE');
-        const sxAtmPe = calcBS(sx.price, SX_ATM, 3, sxIv + 0.2, 'PE');
+        const sxDte = Math.max(1, LIVE_DTE <= 2 ? LIVE_DTE : 3);
+        const sxAtmCe = calcBS(sx.price, SX_ATM, sxDte, sxIv, 'CE');
+        const sxAtmPe = calcBS(sx.price, SX_ATM, sxDte, sxIv + 0.2, 'PE');
         const sxStrad = sxAtmCe.price + sxAtmPe.price;
         setTxt('p7-spot-badge', `Spot: ${sx.price.toLocaleString('en-IN', { minimumFractionDigits: 2 })} (${fmtSign(sx.changePct, 2)}%)`);
         setTxt('p7-pcr-badge', `ATM: ${SX_ATM.toLocaleString('en-IN')} · Lot: 20`);
@@ -5190,6 +5225,16 @@
 
         // Footer sync stamp
         setTxt('footer-sync-meta', `${LIVE_STATE.sourceLabel} · Last Sync: ${LIVE_STATE.fetchedAt} · All 7 pages synced · Lots: Nifty 65 · BN 30 · Sensex 20.`);
+      }
+
+      const MONTH_NAMES_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      function formatEpochDDMonIST(epochSec) {
+        try {
+          const d = new Date((epochSec + 19800) * 1000);
+          return `${String(d.getUTCDate()).padStart(2, '0')} ${MONTH_NAMES_SHORT[d.getUTCMonth()]}`;
+        } catch {
+          return 'Today';
+        }
       }
 
       function applyIncomingPayload(payload, label) {
@@ -5232,11 +5277,26 @@
               updated = true;
             }
           });
+          // Sync Page 1 Daily Price Structure candles dynamically from real Yahoo 1d bars
+          const n1d = payload.indices.NIFTY?.bars1d;
+          if (Array.isArray(n1d) && n1d.length >= 10) {
+            const tail10 = n1d.slice(-10);
+            DAILY_CANDLES.length = 0;
+            tail10.forEach(b => {
+              DAILY_CANDLES.push({
+                date: formatEpochDDMonIST(b.t),
+                o: +Number(b.o).toFixed(2),
+                h: +Number(b.h).toFixed(2),
+                l: +Number(b.l).toFixed(2),
+                c: +Number(b.c).toFixed(2)
+              });
+            });
+          }
           // Keep GIFT aligned if live feed had NIFTY but not GIFT
           if (payload.indices.NIFTY?.price && !payload.indices.GIFT?.price) {
             const nP = LIVE_STATE.indices.NIFTY.price;
             LIVE_STATE.indices.GIFT = Object.assign({}, LIVE_STATE.indices.GIFT, {
-              price: +(nP + 75).toFixed(2),
+              price: +(nP + 4).toFixed(2),
               changePct: LIVE_STATE.indices.NIFTY.changePct
             });
           }
@@ -5244,15 +5304,19 @@
         if (payload.optionChains && payload.optionChains.NIFTY && Array.isArray(payload.optionChains.NIFTY.rows) && payload.optionChains.NIFTY.rows.length > 5) {
           const oc = payload.optionChains.NIFTY;
           const spot = oc.spot || LIVE_STATE.indices.NIFTY.price;
+          if (oc.dte != null && oc.dte >= 0) LIVE_DTE = Math.max(1, oc.dte);
+          if (oc.maxPain) LIVE_MAX_PAIN = oc.maxPain;
+          if (oc.pcr) LIVE_PCR = oc.pcr;
+          if (oc.expiry) LIVE_EXPIRY_LABEL = oc.expiry;
           const near = oc.rows.filter(r => Math.abs(r.strike - spot) <= 600);
           if (near.length >= 6) {
             OPTION_CHAIN.length = 0;
-            const vix = LIVE_STATE.indices.VIX.price || 13.4;
+            const vix = LIVE_STATE.indices.VIX.price || 12.95;
             near.forEach(r => {
               const ivC = r.cIv || vix;
               const ivP = r.pIv || vix;
-              const bsC = calcBS(spot, r.strike, LIVE_DTE, ivC, 'CE');
-              const bsP = calcBS(spot, r.strike, LIVE_DTE, ivP, 'PE');
+              const bsC = calcBS(spot, r.strike, Math.max(1, LIVE_DTE), ivC, 'CE');
+              const bsP = calcBS(spot, r.strike, Math.max(1, LIVE_DTE), ivP, 'PE');
               OPTION_CHAIN.push({
                 strike: r.strike, cOI: r.cOI, cChg: r.cChg, cLtp: r.cLtp, cDay: r.cDay, cIv: ivC,
                 cD: r.cD ?? +bsC.delta.toFixed(2), cG: r.cG ?? +bsC.gamma.toFixed(4), cT: r.cT ?? +bsC.theta.toFixed(2), cV: r.cV ?? +bsC.vega.toFixed(2), cB: r.cChg < 0 ? 'SC' : 'SB',
@@ -5260,8 +5324,6 @@
                 pD: r.pD ?? +bsP.delta.toFixed(2), pG: r.pG ?? +bsP.gamma.toFixed(4), pT: r.pT ?? +bsP.theta.toFixed(2), pV: r.pV ?? +bsP.vega.toFixed(2), pB: r.pChg > 0 ? 'SB' : 'LU'
               });
             });
-            if (oc.pcr) LIVE_PCR = oc.pcr;
-            if (oc.expiry) LIVE_EXPIRY_LABEL = oc.expiry;
             LIVE_STATE.hasLiveNseChain = true;
             updated = true;
           }
@@ -5269,13 +5331,15 @@
         if (payload.optionChains && payload.optionChains.BANKNIFTY && Array.isArray(payload.optionChains.BANKNIFTY.rows) && payload.optionChains.BANKNIFTY.rows.length > 5) {
           const bOc = payload.optionChains.BANKNIFTY;
           const bSpot = bOc.spot || LIVE_STATE.indices.BANKNIFTY.price;
-          const nearB = bOc.rows.filter(r => Math.abs(r.strike - bSpot) <= 1500).slice(0, 12);
+          if (bOc.maxPain) BN_MAX_PAIN = bOc.maxPain;
+          const bnDte = Math.max(1, bOc.dte != null ? bOc.dte : LIVE_DTE);
+          const nearB = bOc.rows.filter(r => Math.abs(r.strike - bSpot) <= 1500).slice(0, 13);
           if (nearB.length >= 5) {
             BN_CHAIN.length = 0;
-            const bIv = (LIVE_STATE.indices.VIX.price || 13.4) + 1.8;
+            const bIv = (LIVE_STATE.indices.VIX.price || 12.95) + 1.8;
             nearB.forEach(r => {
-              const bsC = calcBS(bSpot, r.strike, 8, r.cIv || bIv, 'CE');
-              const bsP = calcBS(bSpot, r.strike, 8, r.pIv || bIv, 'PE');
+              const bsC = calcBS(bSpot, r.strike, bnDte, r.cIv || bIv, 'CE');
+              const bsP = calcBS(bSpot, r.strike, bnDte, r.pIv || bIv, 'PE');
               BN_CHAIN.push({
                 strike: r.strike, cOI: r.cOI, cChg: r.cChg, cLtp: r.cLtp, cDay: r.cDay, cIv: r.cIv || bIv,
                 cD: r.cD ?? +bsC.delta.toFixed(2), cG: r.cG ?? +bsC.gamma.toFixed(4), cT: r.cT ?? +bsC.theta.toFixed(2), cV: r.cV ?? +bsC.vega.toFixed(2),
@@ -5290,6 +5354,7 @@
         if (updated) {
           LIVE_STATE.mode = 'live';
           LIVE_STATE.sourceLabel = label;
+          LIVE_STATE.marketTimeEpoch = payload.marketTimeEpoch || payload.fetchedAtEpoch || Math.floor(Date.now() / 1000);
           LIVE_STATE.fetchedAt = payload.fetchedAtIST || new Date().toLocaleTimeString('en-IN', { hour12: false }) + ' IST';
           syncAllDashboardPages();
         }
@@ -5323,6 +5388,7 @@
         const price = meta.regularMarketPrice || bars[bars.length - 1]?.c;
         if (!price) return null;
         const prev = meta.chartPreviousClose || meta.previousClose || price;
+        const marketTime = meta.regularMarketTime || bars[bars.length - 1]?.t || 0;
         return {
           price: +price.toFixed(2),
           prevClose: +prev.toFixed(2),
@@ -5332,6 +5398,7 @@
           high: meta.regularMarketDayHigh || Math.max(...bars.map(b => b.h), price),
           low: meta.regularMarketDayLow || Math.min(...bars.map(b => b.l), price),
           volume: meta.regularMarketVolume || bars.reduce((a, b) => a + b.v, 0),
+          marketTime,
           bars1m: bars
         };
       }
@@ -5354,6 +5421,27 @@
         });
       }
 
+      // Tier-1 Zero-CORS Live Feed (Auto-updated every 5m during NSE market hours via GitHub Actions)
+      const GITHUB_MARKET_JSON_URLS = [
+        'https://raw.githubusercontent.com/arvinarora-ops/nifty50-options-mtf-dashboard/main/market_data.json',
+        './market_data.json'
+      ];
+
+      async function fetchGitHubLiveFeed(cb) {
+        const attempts = GITHUB_MARKET_JSON_URLS.map(async (base) => {
+          const data = await fetchWithTimeout(`${base}?_cb=${cb}`, 4000);
+          if (data && data.indices && data.indices.NIFTY && data.indices.NIFTY.price) {
+            return data;
+          }
+          throw new Error('Invalid market_data.json');
+        });
+        try {
+          return await Promise.any(attempts);
+        } catch {
+          return null;
+        }
+      }
+
       // Parallel Cache-Busted Yahoo Finance Fetcher (Races Direct + 4 Browser CORS Relays Simultaneously!)
       async function fetchYahooWithCorsFallback(forceBust = false) {
         const map = { NIFTY: '^NSEI', BANKNIFTY: '^NSEBANK', SENSEX: '^BSESN', VIX: '^INDIAVIX' };
@@ -5367,7 +5455,7 @@
         ];
 
         async function tryTier(tier) {
-          const payload = { indices: {} };
+          const payload = { indices: {}, marketTimeEpoch: 0 };
           let okCount = 0;
           await Promise.all(Object.entries(map).map(async ([k, sym]) => {
             const urls = [
@@ -5380,13 +5468,27 @@
                 const parsed = parseYahooChartJson(json);
                 if (parsed && parsed.price) {
                   payload.indices[k] = parsed;
+                  if (parsed.marketTime && parsed.marketTime > payload.marketTimeEpoch) {
+                    payload.marketTimeEpoch = parsed.marketTime;
+                  }
                   okCount++;
                   return;
                 }
               } catch {}
             }
           }));
-          if (okCount >= 2) return { payload, label: tier.name };
+          if (okCount >= 2) {
+            if (payload.marketTimeEpoch) {
+              const d = new Date((payload.marketTimeEpoch + 19800) * 1000);
+              const dd = String(d.getUTCDate()).padStart(2, '0');
+              const mon = MONTH_NAMES_SHORT[d.getUTCMonth()];
+              const yyyy = d.getUTCFullYear();
+              const hh = String(d.getUTCHours()).padStart(2, '0');
+              const mm = String(d.getUTCMinutes()).padStart(2, '0');
+              payload.fetchedAtIST = `${dd} ${mon} ${yyyy}, ${hh}:${mm} IST`;
+            }
+            return { payload, label: tier.name };
+          }
           throw new Error(tier.name + ' failed');
         }
 
@@ -5419,39 +5521,70 @@
           }
         };
 
-        // Tier 1: Local Live Bridge (Full Live NSE Option Chain + Yahoo 1m Candles)
-        const bridgeUrl = getSavedBridgeUrl();
+        // Tier 1: Zero-CORS Live Auto-Sync Feed (market_data.json updated every 5m during NSE hours)
+        let ghLoaded = false;
+        let ghMarketEpoch = 0;
         try {
-          if (bridgeUrl) {
-            const sep = bridgeUrl.includes('?') ? '&' : '?';
-            const data = await fetchWithTimeout(`${bridgeUrl}${sep}force=1&_cb=${cb}`, 2600);
-            if (applyIncomingPayload(data, 'Live Bridge')) {
-              const info = `✓ Force Refreshed at <strong>${LIVE_STATE.fetchedAt}</strong> via <strong>Local Live Bridge</strong> (NSE Option Chain + 1m candles) — all 7 pages updated.`;
-              if (msg) msg.innerHTML = info;
-              if (isForce) showFeedDiag(info, 'ok');
+          const ghData = await fetchGitHubLiveFeed(cb);
+          if (ghData && applyIncomingPayload(ghData, 'GitHub Live Auto-Sync')) {
+            ghLoaded = true;
+            ghMarketEpoch = ghData.marketTimeEpoch || ghData.fetchedAtEpoch || 0;
+            const info = `✓ Synced latest market data (<strong>${LIVE_STATE.fetchedAt}</strong>) via <strong>GitHub Live Auto-Sync</strong> (Real 1m/1h/1d candles + Option Chains) — all 7 pages updated.`;
+            if (msg) msg.innerHTML = info;
+            if (isForce) showFeedDiag(info, 'ok');
+            if (!isForce) {
               finishBtn();
               return true;
             }
           }
         } catch {}
 
-        // Tier 2 & 3: Parallel Race across Direct Yahoo + 4 Browser CORS Relays
+        // Tier 2: Local Live Bridge (Full Live NSE Option Chain + Real-Time 1m Candles)
+        const bridgeUrl = getSavedBridgeUrl();
         try {
-          const res = await fetchYahooWithCorsFallback(true);
-          if (res && applyIncomingPayload(res.payload, res.label)) {
-            const info = `✓ Force Refreshed at <strong>${LIVE_STATE.fetchedAt}</strong> via <strong>${res.label}</strong> (Live Yahoo 1m/5m quotes) — all 7 pages, Greeks &amp; MTF updated.`;
-            if (msg) msg.innerHTML = info;
-            if (isForce) showFeedDiag(info, 'ok');
-            finishBtn();
-            return true;
+          if (bridgeUrl) {
+            const sep = bridgeUrl.includes('?') ? '&' : '?';
+            const data = await fetchWithTimeout(`${bridgeUrl}${sep}force=1&_cb=${cb}`, 2200);
+            const bEpoch = data?.marketTimeEpoch || data?.fetchedAtEpoch || Math.floor(Date.now() / 1000);
+            if (!ghLoaded || bEpoch > ghMarketEpoch) {
+              if (applyIncomingPayload(data, 'Live Bridge')) {
+                const info = `✓ Force Refreshed at <strong>${LIVE_STATE.fetchedAt}</strong> via <strong>Local Live Bridge</strong> (NSE Option Chain + 1m candles) — all 7 pages updated.`;
+                if (msg) msg.innerHTML = info;
+                if (isForce) showFeedDiag(info, 'ok');
+                finishBtn();
+                return true;
+              }
+            }
           }
         } catch {}
 
+        // Tier 3: Parallel Race across Direct Yahoo + 4 Browser CORS Relays (only overwrites Tier 1 if strictly newer!)
+        try {
+          const res = await fetchYahooWithCorsFallback(true);
+          if (res && res.payload) {
+            const yEpoch = res.payload.marketTimeEpoch || 0;
+            if (!ghLoaded || (yEpoch > ghMarketEpoch + 30)) {
+              if (applyIncomingPayload(res.payload, res.label)) {
+                const info = `✓ Force Refreshed at <strong>${LIVE_STATE.fetchedAt}</strong> via <strong>${res.label}</strong> (Live Yahoo 1m/5m quotes) — all 7 pages, Greeks &amp; MTF updated.`;
+                if (msg) msg.innerHTML = info;
+                if (isForce) showFeedDiag(info, 'ok');
+                finishBtn();
+                return true;
+              }
+            }
+          }
+        } catch {}
+
+        if (ghLoaded) {
+          finishBtn();
+          return true;
+        }
+
         // Tier 4: Strict CSP Preview Sandbox Fallback
         LIVE_STATE.mode = 'snapshot';
-        LIVE_STATE.fetchedAt = '23 Dec 2026, 15:30 IST (Verified EOD)';
+        LIVE_STATE.fetchedAt = '28 Dec 2026, 15:41 IST (Verified EOD)';
         syncAllDashboardPages();
-        const warnText = '⚠ <strong>Embedded Preview CSP blocked external network fetch.</strong> Showing latest verified <strong>23 Dec 2026 EOD</strong> snapshot. To get live automatic refreshes: click <strong>Save HTML</strong> and open in Chrome/Edge, OR click <strong>Quick Live Sync</strong> above to enter live Spot prices right now.';
+        const warnText = '⚠ <strong>Network fetch blocked by sandbox CSP.</strong> Showing latest verified <strong>28 Dec 2026 EOD</strong> snapshot. Open the live GitHub Pages link in Chrome/Edge for automatic zero-CORS live updates, or click <strong>Quick Live Sync</strong> above.';
         if (msg) msg.innerHTML = warnText;
         if (isForce) {
           showFeedDiag(warnText, 'warn');

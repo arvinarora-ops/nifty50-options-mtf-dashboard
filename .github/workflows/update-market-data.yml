@@ -1,0 +1,43 @@
+name: Update Live Market Data
+
+on:
+  schedule:
+    # Every 5 minutes during NSE/BSE market hours (Mon–Fri, 03:45–10:15 UTC = 09:15–15:45 IST)
+    - cron: '*/5 3-10 * * 1-5'
+    # EOD settlement snapshot (Mon–Fri, 10:30 UTC = 16:00 IST)
+    - cron: '30 10 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-data-update
+  cancel-in-progress: true
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest NSE/BSE indices, MTF/HTF candles & Option Chains
+        run: python3 scripts/fetch_market_data.py
+
+      - name: Commit and push updated market_data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet market_data.json; then
+            git add market_data.json
+            git commit -m "chore: auto-update live market_data.json ($(TZ=Asia/Kolkata date '+%d %b %Y %H:%M IST'))"
+            git push
+          else
+            echo "No changes in market_data.json"
+          fi
